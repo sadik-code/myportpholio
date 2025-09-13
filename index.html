@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basic Form</title>
+</head>
+<body>
+
+  <h2>Registration Form</h2>
+
+  <form action="/submit-form" method="POST">
+    
+    <!-- Name input -->
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+    
+    <!-- Email input -->
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+    
+    <!-- Password input -->
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+    
+    <!-- Gender radio buttons -->
+    <label>Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label><br>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label><br><br>
+    
+    <!-- Interests checkboxes -->
+    <label>Interests:</label><br>
+    <input type="checkbox" id="sports" name="interests" value="sports">
+    <label for="sports">Sports</label><br>
+    <input type="checkbox" id="music" name="interests" value="music">
+    <label for="music">Music</label><br>
+    <input type="checkbox" id="reading" name="interests" value="reading">
+    <label for="reading">Reading</label><br><br>
+    
+    <!-- Dropdown (select) -->
+    <label for="country">Country:</label><br>
+    <select id="country" name="country">
+      <option value="usa">United States</option>
+      <option value="uk">United Kingdom</option>
+      <option value="canada">Canada</option>
+      <option value="australia">Australia</option>
+    </select><br><br>
+    
+    <!-- Submit button -->
+    <input type="submit" value="Register">
+
+  </form>
+
+</body>
+</html>
